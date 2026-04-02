@@ -1,0 +1,20 @@
+# Maven and Tycho build output
+target/
+**/target/
+.polyglot.*
+
+# Eclipse workspace metadata
+bin/
+**/bin/
+.settings/
+**/.settings/
+*.launch
+.metadata/
+
+# OS and editor noise
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

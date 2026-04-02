@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Example Bundle
+Bundle-SymbolicName: com.example.bundle;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Require-Bundle: org.eclipse.paho.mqttv5.client;bundle-version="1.2.5"
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Automatic-Module-Name: com.example.bundle
